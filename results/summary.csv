@@ -1,0 +1,5 @@
+rank,source,set_id,mean_total_out_of_50,Alignment,Measurability,Non-overlap,Cross-course,Specificity,judges
+1,Claude,Set B,48.5,10.0,9.5,9.5,10.0,9.5,ChatGPT; Gemini
+2,ChatGPT,Set D,48.0,9.5,9.5,10.0,9.5,9.5,Claude; Gemini
+3,Gemini,Set A,44.0,8.5,9.0,9.0,9.0,8.5,ChatGPT; Claude
+4,Experts,Set C,28.0,5.33,5.0,5.0,8.0,4.67,ChatGPT; Claude; Gemini

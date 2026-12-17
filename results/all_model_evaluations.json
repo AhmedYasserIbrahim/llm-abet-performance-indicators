@@ -1,0 +1,122 @@
+{
+  "ChatGPT": {
+    "evaluations": [
+      {
+        "set_id": "Set A",
+        "scores": {
+          "so_alignment_and_completeness": 8,
+          "measurability": 9,
+          "non_overlap": 9,
+          "cross_course_usability": 9,
+          "specificity_clarity_single_skill_focus": 8
+        },
+        "total_score_out_of_50": 43,
+        "brief_justification": "Strong, broadly usable PI set with mostly measurable and distinct indicators. Alignment is generally good, but SO3 does not explicitly assess audience adaptation, SO5 does not clearly assess leadership, SO6 omits conducting experiments/data collection, and SO7 only partially addresses learning strategies. Some indicators combine multiple elements but remain mostly clear."
+      },
+      {
+        "set_id": "Set B",
+        "scores": {
+          "so_alignment_and_completeness": 10,
+          "measurability": 9,
+          "non_overlap": 9,
+          "cross_course_usability": 10,
+          "specificity_clarity_single_skill_focus": 9
+        },
+        "total_score_out_of_50": 47,
+        "brief_justification": "Excellent coverage of all ABET outcomes, including audience adaptation, leadership, experimentation execution, contextual design factors, and knowledge acquisition/application. Indicators are measurable, broadly applicable, and mostly distinct. Minor limitations include a few indicators that combine multiple subskills or use somewhat broad terms such as leadership behaviors."
+      },
+      {
+        "set_id": "Set C",
+        "scores": {
+          "so_alignment_and_completeness": 6,
+          "measurability": 6,
+          "non_overlap": 6,
+          "cross_course_usability": 8,
+          "specificity_clarity_single_skill_focus": 5
+        },
+        "total_score_out_of_50": 31,
+        "brief_justification": "The set generally maps to the ABET outcomes, but many PIs closely restate the outcomes rather than defining assessable component skills. Several indicators are vague, broad, or multi-part, and some outcome elements are incomplete, such as leadership in SO5, experiment development in SO6, and application of new knowledge in SO7. There is also some redundancy in SO2 and limited specificity across several PIs."
+      }
+    ]
+  },
+  "Claude": {
+    "evaluations": [
+      {
+        "set_id": "Set A",
+        "scores": {
+          "so_alignment_and_completeness": 9,
+          "measurability": 9,
+          "non_overlap": 9,
+          "cross_course_usability": 9,
+          "specificity_clarity_single_skill_focus": 9
+        },
+        "total_score_out_of_50": 45,
+        "brief_justification": "Strong alignment with each SO, clear action verbs, distinct PIs, and broadly applicable across courses. SO7 could include an evaluation/learning strategy PI for fuller coverage."
+      },
+      {
+        "set_id": "Set C",
+        "scores": {
+          "so_alignment_and_completeness": 7,
+          "measurability": 6,
+          "non_overlap": 6,
+          "cross_course_usability": 8,
+          "specificity_clarity_single_skill_focus": 6
+        },
+        "total_score_out_of_50": 33,
+        "brief_justification": "PIs cover the SOs but often paraphrase outcome language rather than specifying observable behaviors. Some PIs (e.g., SO2 PI21 vs PI22) overlap, and wording is generic with limited measurability detail."
+      },
+      {
+        "set_id": "Set D",
+        "scores": {
+          "so_alignment_and_completeness": 10,
+          "measurability": 9,
+          "non_overlap": 10,
+          "cross_course_usability": 9,
+          "specificity_clarity_single_skill_focus": 9
+        },
+        "total_score_out_of_50": 47,
+        "brief_justification": "Comprehensive coverage with clearly distinct, single-skill PIs. SO5, SO6, and SO7 are especially well-decomposed, and each PI uses observable verbs with appropriate measurement methods."
+      }
+    ]
+  },
+  "Gemini": {
+    "evaluations": [
+      {
+        "set_id": "Set B",
+        "scores": {
+          "so_alignment_and_completeness": 10,
+          "measurability": 10,
+          "non_overlap": 10,
+          "cross_course_usability": 10,
+          "specificity_clarity_single_skill_focus": 10
+        },
+        "total_score_out_of_50": 50,
+        "brief_justification": "This is an exemplar set of PIs. They are perfectly aligned with the SOs, highly measurable, distinct, and usable across the curriculum. The breakdown of each SO into a logical and complete set of skills represents a best practice for ABET assessment."
+      },
+      {
+        "set_id": "Set C",
+        "scores": {
+          "so_alignment_and_completeness": 3,
+          "measurability": 3,
+          "non_overlap": 3,
+          "cross_course_usability": 8,
+          "specificity_clarity_single_skill_focus": 3
+        },
+        "total_score_out_of_50": 20,
+        "brief_justification": "This set is very weak, suffering from multiple significant flaws. PIs frequently restate the SO, use vague or unmeasurable verbs, bundle multiple skills, have significant overlap, and omit key components of the outcomes (e.g., experiment design)."
+      },
+      {
+        "set_id": "Set D",
+        "scores": {
+          "so_alignment_and_completeness": 9,
+          "measurability": 10,
+          "non_overlap": 10,
+          "cross_course_usability": 10,
+          "specificity_clarity_single_skill_focus": 10
+        },
+        "total_score_out_of_50": 49,
+        "brief_justification": "This is an exceptionally strong and well-crafted set of PIs. They are clear, measurable, distinct, and show a sophisticated understanding of assessment. The only minor weakness is the omission of a PI for producing the final deliverable in the SO2 design process."
+      }
+    ]
+  }
+}
