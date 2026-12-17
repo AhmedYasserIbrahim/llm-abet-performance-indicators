@@ -1,0 +1,43 @@
+{
+  "set_id": "Set C",
+  "evaluations": [
+    {
+      "evaluator": "ChatGPT",
+      "scores": {
+        "so_alignment_and_completeness": 6,
+        "measurability": 6,
+        "non_overlap": 6,
+        "cross_course_usability": 8,
+        "specificity_clarity_single_skill_focus": 5
+      },
+      "total_score_out_of_50": 31,
+      "brief_justification": "The set generally maps to the ABET outcomes, but many PIs closely restate the outcomes rather than defining assessable component skills. Several indicators are vague, broad, or multi-part, and some outcome elements are incomplete, such as leadership in SO5, experiment development in SO6, and application of new knowledge in SO7. There is also some redundancy in SO2 and limited specificity across several PIs."
+    },
+    {
+      "evaluator": "Claude",
+      "scores": {
+        "so_alignment_and_completeness": 7,
+        "measurability": 6,
+        "non_overlap": 6,
+        "cross_course_usability": 8,
+        "specificity_clarity_single_skill_focus": 6
+      },
+      "total_score_out_of_50": 33,
+      "brief_justification": "PIs cover the SOs but often paraphrase outcome language rather than specifying observable behaviors. Some PIs (e.g., SO2 PI21 vs PI22) overlap, and wording is generic with limited measurability detail."
+    },
+    {
+      "evaluator": "Gemini",
+      "scores": {
+        "so_alignment_and_completeness": 3,
+        "measurability": 3,
+        "non_overlap": 3,
+        "cross_course_usability": 8,
+        "specificity_clarity_single_skill_focus": 3
+      },
+      "total_score_out_of_50": 20,
+      "brief_justification": "This set is very weak, suffering from multiple significant flaws. PIs frequently restate the SO, use vague or unmeasurable verbs, bundle multiple skills, have significant overlap, and omit key components of the outcomes (e.g., experiment design)."
+    }
+  ],
+  "mean_total_score_out_of_50": 28.0,
+  "number_of_evaluators": 3
+}

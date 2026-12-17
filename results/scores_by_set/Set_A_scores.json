@@ -1,0 +1,31 @@
+{
+  "set_id": "Set A",
+  "evaluations": [
+    {
+      "evaluator": "ChatGPT",
+      "scores": {
+        "so_alignment_and_completeness": 8,
+        "measurability": 9,
+        "non_overlap": 9,
+        "cross_course_usability": 9,
+        "specificity_clarity_single_skill_focus": 8
+      },
+      "total_score_out_of_50": 43,
+      "brief_justification": "Strong, broadly usable PI set with mostly measurable and distinct indicators. Alignment is generally good, but SO3 does not explicitly assess audience adaptation, SO5 does not clearly assess leadership, SO6 omits conducting experiments/data collection, and SO7 only partially addresses learning strategies. Some indicators combine multiple elements but remain mostly clear."
+    },
+    {
+      "evaluator": "Claude",
+      "scores": {
+        "so_alignment_and_completeness": 9,
+        "measurability": 9,
+        "non_overlap": 9,
+        "cross_course_usability": 9,
+        "specificity_clarity_single_skill_focus": 9
+      },
+      "total_score_out_of_50": 45,
+      "brief_justification": "Strong alignment with each SO, clear action verbs, distinct PIs, and broadly applicable across courses. SO7 could include an evaluation/learning strategy PI for fuller coverage."
+    }
+  ],
+  "mean_total_score_out_of_50": 44.0,
+  "number_of_evaluators": 2
+}

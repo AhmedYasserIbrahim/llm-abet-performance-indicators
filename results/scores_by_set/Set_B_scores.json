@@ -1,0 +1,31 @@
+{
+  "set_id": "Set B",
+  "evaluations": [
+    {
+      "evaluator": "ChatGPT",
+      "scores": {
+        "so_alignment_and_completeness": 10,
+        "measurability": 9,
+        "non_overlap": 9,
+        "cross_course_usability": 10,
+        "specificity_clarity_single_skill_focus": 9
+      },
+      "total_score_out_of_50": 47,
+      "brief_justification": "Excellent coverage of all ABET outcomes, including audience adaptation, leadership, experimentation execution, contextual design factors, and knowledge acquisition/application. Indicators are measurable, broadly applicable, and mostly distinct. Minor limitations include a few indicators that combine multiple subskills or use somewhat broad terms such as leadership behaviors."
+    },
+    {
+      "evaluator": "Gemini",
+      "scores": {
+        "so_alignment_and_completeness": 10,
+        "measurability": 10,
+        "non_overlap": 10,
+        "cross_course_usability": 10,
+        "specificity_clarity_single_skill_focus": 10
+      },
+      "total_score_out_of_50": 50,
+      "brief_justification": "This is an exemplar set of PIs. They are perfectly aligned with the SOs, highly measurable, distinct, and usable across the curriculum. The breakdown of each SO into a logical and complete set of skills represents a best practice for ABET assessment."
+    }
+  ],
+  "mean_total_score_out_of_50": 48.5,
+  "number_of_evaluators": 2
+}

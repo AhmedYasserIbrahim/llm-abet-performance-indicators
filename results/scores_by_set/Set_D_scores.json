@@ -1,0 +1,31 @@
+{
+  "set_id": "Set D",
+  "evaluations": [
+    {
+      "evaluator": "Claude",
+      "scores": {
+        "so_alignment_and_completeness": 10,
+        "measurability": 9,
+        "non_overlap": 10,
+        "cross_course_usability": 9,
+        "specificity_clarity_single_skill_focus": 9
+      },
+      "total_score_out_of_50": 47,
+      "brief_justification": "Comprehensive coverage with clearly distinct, single-skill PIs. SO5, SO6, and SO7 are especially well-decomposed, and each PI uses observable verbs with appropriate measurement methods."
+    },
+    {
+      "evaluator": "Gemini",
+      "scores": {
+        "so_alignment_and_completeness": 9,
+        "measurability": 10,
+        "non_overlap": 10,
+        "cross_course_usability": 10,
+        "specificity_clarity_single_skill_focus": 10
+      },
+      "total_score_out_of_50": 49,
+      "brief_justification": "This is an exceptionally strong and well-crafted set of PIs. They are clear, measurable, distinct, and show a sophisticated understanding of assessment. The only minor weakness is the omission of a PI for producing the final deliverable in the SO2 design process."
+    }
+  ],
+  "mean_total_score_out_of_50": 48.0,
+  "number_of_evaluators": 2
+}
