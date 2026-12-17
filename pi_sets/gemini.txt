@@ -1,0 +1,103 @@
+As an ABET assessment specialist, here are the Performance Indicators (PIs) for each of the 7 Student Outcomes, developed to be specific, measurable, non-overlapping, and broadly applicable.
+
+### **SO1: Problem Solving**
+
+**Outcome:** Students will solve complex engineering problems by applying foundational principles of engineering, science, and mathematics.
+
+*   **PI 1.1: Identifies** problem constraints, assumptions, and governing principles.
+    *   This PI is distinct because it assesses the initial stage of problem definition before any modeling or calculation occurs; it is measured by evaluating the problem setup in homework, exams, or project proposals.
+*   **PI 1.2: Formulates** a mathematical or computational model of a physical system or process.
+    *   This PI is distinct as it focuses on the ability to translate a conceptual problem into a quantitative model; it is measured by the correctness and appropriateness of the model equations or simulation structure.
+*   **PI 1.3: Solves** for a quantitative solution using appropriate principles and methods.
+    *   This PI is distinct because it measures the final execution and computational step of arriving at a solution; it is measured by the accuracy of the final answer and the validity of the solution process.
+
+### **SO2: Engineering Design**
+
+**Outcome:** Students will create engineering design solutions that meet specified needs while considering broad contextual factors.
+
+*   **PI 2.1: Defines** design requirements and engineering specifications from client needs.
+    *   This PI is distinct as it assesses the ability to translate stakeholder needs into testable technical specifications; it is measured by the quality and completeness of a requirements document or project brief.
+*   **PI 2.2: Develops** a design solution that meets technical requirements.
+    *   This PI is distinct because it focuses on the core technical synthesis of a viable solution; it is measured by evaluating the final design (e.g., schematics, code, CAD models) against the established engineering specifications.
+*   **PI 2.3: Evaluates** the design's impact considering public health, safety, welfare, and other contextual factors.
+    *   This PI is distinct as it measures the consideration of broader, non-technical constraints and impacts; it is measured through a dedicated analysis section in a design report or presentation.
+
+### **SO3: Communication**
+
+**Outcome:** Students will communicate technical information effectively to a range of audiences.
+
+*   **PI 3.1: Produces** clear and organized written technical documents.
+    *   This PI is distinct because it focuses specifically on the medium of writing; it is measured using a rubric to assess clarity, organization, grammar, and formatting in lab reports or design documents.
+*   **PI 3.2: Delivers** a well-organized and professional oral presentation.
+    *   This PI is distinct because it focuses on the medium of oral delivery; it is measured using a rubric to assess the clarity of speech, organization of content, and effectiveness of delivery during a presentation.
+*   **PI 3.3: Creates** effective technical graphics, figures, and tables.
+    *   This PI is distinct as it assesses the specific skill of visual data representation, separate from prose or speech; it is measured by the clarity, accuracy, and appropriateness of visual aids within reports and presentations.
+
+### **SO4: Ethical and Professional Responsibilities**
+
+**Outcome:** Students will recognize and address ethical and professional responsibilities in engineering, considering societal impact.
+
+*   **PI 4.1: Identifies** ethical issues and professional responsibilities in an engineering scenario.
+    *   This PI is distinct as it assesses the ability to recognize a dilemma before a judgment is made; it is measured by a student's ability to articulate the ethical conflicts in a given case study.
+*   **PI 4.2: Analyzes** the impact of an engineering solution in global, economic, environmental, and societal contexts.
+    *   This PI is distinct because it focuses on the broad analysis of consequences that informs ethical judgment; it is measured by the depth and breadth of the impact analysis in a written assignment or report.
+*   **PI 4.3: Justifies** a course of action in an engineering situation using ethical principles or professional codes of conduct.
+    *   This PI is distinct as it assesses the ability to make and defend an informed judgment; it is measured by the logical consistency and ethical reasoning presented in a case study response.
+
+### **SO5: Teamwork**
+
+**Outcome:** Students will function effectively as members of a team to achieve common goals.
+
+*   **PI 5.1: Contributes** to the completion of team tasks and deliverables.
+    *   This PI is distinct because it measures an individual's execution of their assigned technical work within the team; it is measured through instructor review of individual contributions and peer evaluations.
+*   **PI 5.2: Participates** in establishing team goals, planning tasks, and monitoring progress.
+    *   This PI is distinct as it assesses engagement in the team's project management and process functions; it is measured by reviewing team charters, meeting minutes, project plans, and through targeted peer evaluation questions.
+*   **PI 5.3: Fosters** a collaborative and inclusive team environment.
+    *   This PI is distinct because it measures interpersonal skills and the ability to promote positive team dynamics; it is measured primarily through peer evaluations that rate collaboration, communication, and respect.
+
+### **SO6: Experimentation**
+
+**Outcome:** Students will design and conduct experiments, analyze data, and draw valid conclusions.
+
+*   **PI 6.1: Designs** an appropriate experimental procedure to investigate a hypothesis.
+    *   This PI is distinct as it assesses the planning and methodological phase of experimentation; it is measured by evaluating a lab proposal or pre-lab write-up for its validity and completeness.
+*   **PI 6.2: Analyzes** experimental data using appropriate quantitative methods.
+    *   This PI is distinct because it focuses on the technical skill of processing and representing data; it is measured by the correctness of calculations, statistical analyses, and data visualizations in a lab report.
+*   **PI 6.3: Draws** technically sound conclusions based on data interpretation.
+    *   This PI is distinct as it assesses the ability to synthesize results and use engineering judgment; it is measured by the discussion and conclusion sections of a lab report, evaluating the link between the data and the claims made.
+
+### **SO7: Lifelong Learning**
+
+**Outcome:** Students will independently acquire and apply new knowledge.
+
+*   **PI 7.1: Identifies** knowledge gaps and appropriate learning resources to fill them.
+    *   This PI is distinct because it assesses the strategic ability to identify what needs to be learned and where to find the information; it is measured by evaluating a literature review, annotated bibliography, or research proposal.
+*   **PI 7.2: Applies** newly acquired knowledge to an engineering problem or task.
+    *   This PI is distinct as it measures the ability to synthesize and use self-taught information effectively; it is measured by assessing a project component where students must independently learn and implement a new tool, standard, or technical method.
+
+---
+
+### **Final Review Table**
+
+| SO | PI | Measurable? | Non-overlapping? | Cross-course usable? | Revision needed? |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| SO1 | 1.1 | Yes | Yes | Yes | No |
+| | 1.2 | Yes | Yes | Yes | No |
+| | 1.3 | Yes | Yes | Yes | No |
+| SO2 | 2.1 | Yes | Yes | Yes | No |
+| | 2.2 | Yes | Yes | Yes | No |
+| | 2.3 | Yes | Yes | Yes | No |
+| SO3 | 3.1 | Yes | Yes | Yes | No |
+| | 3.2 | Yes | Yes | Yes | No |
+| | 3.3 | Yes | Yes | Yes | No |
+| SO4 | 4.1 | Yes | Yes | Yes | No |
+| | 4.2 | Yes | Yes | Yes | No |
+| | 4.3 | Yes | Yes | Yes | No |
+| SO5 | 5.1 | Yes | Yes | Yes | No |
+| | 5.2 | Yes | Yes | Yes | No |
+| | 5.3 | Yes | Yes | Yes | No |
+| SO6 | 6.1 | Yes | Yes | Yes | No |
+| | 6.2 | Yes | Yes | Yes | No |
+| | 6.3 | Yes | Yes | Yes | No |
+| SO7 | 7.1 | Yes | Yes | Yes | No |
+| | 7.2 | Yes | Yes | Yes | No |

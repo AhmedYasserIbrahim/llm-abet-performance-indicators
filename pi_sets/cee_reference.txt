@@ -1,0 +1,42 @@
+SO 1: An ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics.
+
+PI11: Identify the complex engineering problem.
+PI12: Formulate the complex engineering problem by applying principles of engineering, science, and mathematics.
+PI13: Solve the complex engineering problem by applying principles of engineering, science, and mathematics.
+
+SO 2: An ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors.
+
+PI21: Apply engineering design to produce a solution based on engineering principles.
+PI22: Design a system to meet desired needs within constraints such as public health, safety, and welfare (PHSW).
+PI23: Design a system considering additional needs such as global, cultural, social, environmental, and economic factors.
+
+SO 3: An ability to communicate effectively with a range of audiences.
+
+PI31: Conduct effective oral technical presentations to a range of audiences.
+PI32: Demonstrate effective written communication skills in technical reports.
+PI33: Demonstrate effective graphical communication skills.
+
+SO 4: An ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments, which must consider the impact of engineering solutions in global, economic, environmental, and societal contexts.
+
+PI41: Identify ethically relevant facts.
+PI42: Apply professional codes and standards.
+PI43: Demonstrate understanding of the professional engineer's role.
+PI44: Make ethical and professional judgments considering the impact of global, economic, environmental, and societal contexts.
+
+SO 5: An ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives.
+
+PI51: Demonstrate the ability to interact in a professional, collaborative, and inclusive manner with other team members.
+PI52: Demonstrate the ability to assign clear roles and responsibilities.
+PI53: Demonstrate the ability to establish team goals.
+PI54: Demonstrate the ability to meet the agreed project objectives through a successful plan.
+
+SO 6: An ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions.
+
+PI61: Conduct appropriate standard tests or experimental measurements.
+PI62: Analyze the results using appropriate tools and techniques.
+PI63: Apply engineering judgment to draw conclusions.
+
+SO 7: An ability to acquire and apply new knowledge as needed, using appropriate learning strategies.
+
+PI71: Demonstrate the ability to obtain new or unfamiliar information outside class using appropriate sources.
+PI72: Apply effective and appropriate learning strategies.

@@ -1,0 +1,105 @@
+## SO1: Complex Problem Solving  
+**Restated outcome:** Students identify, formulate, and solve complex engineering problems using engineering, science, and mathematics.
+
+- **PI 1.1: Identify relevant problem data, assumptions, constraints, and applicable principles.**  
+  This is distinct because it assesses problem scoping before modeling or solution; it can be measured through problem statements, assumption lists, and rubric-scored exams or assignments.
+
+- **PI 1.2: Formulate an appropriate mathematical or engineering model for a complex problem.**  
+  This is distinct because it assesses representation of the problem rather than data selection or solution execution; it can be measured through equations, diagrams, system models, or computational formulations.
+
+- **PI 1.3: Solve the formulated problem using appropriate engineering, science, and mathematics methods.**  
+  This is distinct because it assesses execution of solution methods; it can be measured through correctness, method selection, calculations, simulations, and final results.
+
+---
+
+## SO2: Engineering Design  
+**Restated outcome:** Students apply engineering design to produce solutions that meet needs while considering health, safety, welfare, and contextual factors.
+
+- **PI 2.1: Define measurable design requirements from specified needs and contextual constraints.**  
+  This is distinct because it assesses translation of needs into requirements; it can be measured through requirements tables, specifications, and design rubrics.
+
+- **PI 2.2: Generate feasible engineering solutions aligned with stated requirements.**  
+  This is distinct because it assesses creation of candidate solutions rather than requirement definition or evaluation; it can be measured through concepts, sketches, prototypes, or design alternatives.
+
+- **PI 2.3: Evaluate design solutions against public health, safety, welfare, and contextual factors.**  
+  This is distinct because it assesses judgment of design adequacy using required ABET considerations; it can be measured through decision matrices, tradeoff analyses, design reviews, or written justifications.
+
+---
+
+## SO3: Communication  
+**Restated outcome:** Students communicate engineering information effectively for different audiences and purposes.
+
+- **PI 3.1: Adapt technical content to audience, purpose, and context.**  
+  This is distinct because it assesses audience awareness rather than the quality of a written or oral product alone; it can be measured through communication plans, revised explanations, or rubric-scored assignments.
+
+- **PI 3.2: Write clear, coherent technical documents with appropriate evidence and conventions.**  
+  This is distinct because it assesses written communication specifically; it can be measured through reports, memos, lab documents, proposals, or design documentation.
+
+- **PI 3.3: Present technical information with clear delivery and effective visuals.**  
+  This is distinct because it assesses oral and visual communication; it can be measured through presentations, poster sessions, demonstrations, or recorded briefings.
+
+---
+
+## SO4: Ethics and Professional Responsibility  
+**Restated outcome:** Students recognize ethical and professional responsibilities and make informed judgments about engineering impacts.
+
+- **PI 4.1: Recognize ethical and professional responsibilities in engineering situations.**  
+  This is distinct because it assesses identification of responsibilities before analysis or judgment; it can be measured through case responses, quizzes, reflections, or scenario analyses.
+
+- **PI 4.2: Analyze impacts of engineering decisions in global, economic, environmental, and societal contexts.**  
+  This is distinct because it assesses contextual impact analysis rather than ethical recognition or final judgment; it can be measured through case studies, impact assessments, or design evaluations.
+
+- **PI 4.3: Justify an ethical or professional judgment with codes, standards, and stakeholder considerations.**  
+  This is distinct because it assesses reasoned decision-making; it can be measured through written arguments, case conclusions, professional responsibility analyses, or oral defenses.
+
+---
+
+## SO5: Teamwork  
+**Restated outcome:** Students function effectively on teams by contributing, leading, collaborating inclusively, planning work, and meeting objectives.
+
+- **PI 5.1: Lead team processes toward shared objectives.**  
+  This is distinct because it assesses leadership behavior rather than participation or planning alone; it can be measured through peer evaluations, meeting records, instructor observations, or team reflections.
+
+- **PI 5.2: Solicit contributions from all team members during collaboration.**  
+  This is distinct because it assesses inclusive team interaction; it can be measured through peer feedback, observed meetings, collaboration logs, or team climate surveys.
+
+- **PI 5.3: Plan team goals, roles, tasks, and schedules.**  
+  This is distinct because it assesses organization of team work; it can be measured through project plans, Gantt charts, task lists, role assignments, or milestone tracking.
+
+- **PI 5.4: Deliver assigned contributions by agreed standards and deadlines.**  
+  This is distinct because it assesses individual accountability within the team; it can be measured through submitted work, peer evaluations, progress reports, or project deliverables.
+
+---
+
+## SO6: Experimentation and Data Analysis  
+**Restated outcome:** Students develop and conduct experiments, analyze data, and use engineering judgment to draw conclusions.
+
+- **PI 6.1: Design experimental procedures appropriate to the question.**  
+  This is distinct because it assesses experimental planning; it can be measured through lab plans, protocols, test matrices, or procedure rubrics.
+
+- **PI 6.2: Conduct experiments according to procedures, controls, and safety requirements.**  
+  This is distinct because it assesses experimental execution; it can be measured through lab performance, checklists, instructor observations, or recorded test results.
+
+- **PI 6.3: Analyze data with appropriate quantitative or qualitative methods.**  
+  This is distinct because it assesses data processing rather than procedure design or conclusion-making; it can be measured through calculations, plots, statistical analyses, or software outputs.
+
+- **PI 6.4: Draw engineering conclusions from results, uncertainty, limitations, and context.**  
+  This is distinct because it assesses interpretation and judgment; it can be measured through lab reports, discussion sections, design decisions, or technical memos.
+
+---
+
+## SO7: Lifelong Learning  
+**Restated outcome:** Students acquire and apply new knowledge using appropriate learning strategies.
+
+- **PI 7.1: Identify knowledge gaps relevant to an engineering task.**  
+  This is distinct because it assesses recognition of learning needs; it can be measured through self-assessments, project plans, reflections, or problem analyses.
+
+- **PI 7.2: Locate credible resources for the identified knowledge gaps.**  
+  This is distinct because it assesses information acquisition; it can be measured through annotated bibliographies, source lists, research logs, or citation reviews.
+
+- **PI 7.3: Evaluate resource quality and relevance.**  
+  This is distinct because it assesses judgment of information sources; it can be measured through source critiques, literature reviews, annotated references, or evidence-selection rubrics.
+
+- **PI 7.4: Apply newly acquired knowledge to the engineering task.**  
+  This is distinct because it assesses transfer of learning into practice; it can be measured through project work, design changes, calculations, simulations, or written explanations.
+

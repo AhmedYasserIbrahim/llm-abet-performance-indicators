@@ -1,0 +1,92 @@
+# ABET Student Outcomes — Performance Indicators
+
+## SO1: Solving Complex Engineering Problems
+*Restated:* Graduates can identify, formulate, and solve complex engineering problems using engineering, science, and mathematics principles.
+
+- **PI 1.1 — Identify** the key variables, constraints, and assumptions of a complex engineering problem.
+  *Distinct: focuses solely on problem framing; measured via rubric on problem statements or case analyses.*
+- **PI 1.2 — Formulate** mathematical or engineering models that represent the problem.
+  *Distinct: targets translation of the problem into a model; measured by accuracy of equations, diagrams, or governing relations.*
+- **PI 1.3 — Apply** appropriate engineering, science, and mathematics principles to obtain a valid solution.
+  *Distinct: addresses execution of the solution; measured via correctness of computations and methods on assignments/exams.*
+- **PI 1.4 — Verify** the reasonableness of solutions through checks, units, or limiting cases.
+  *Distinct: focuses on validation rather than derivation; measured by rubric on solution-checking steps.*
+
+---
+
+## SO2: Engineering Design
+*Restated:* Graduates can apply engineering design to produce solutions meeting specified needs while considering broad impact factors.
+
+- **PI 2.1 — Define** design requirements, specifications, and realistic constraints.
+  *Distinct: addresses requirements capture; measured via design specification documents.*
+- **PI 2.2 — Generate** multiple alternative design concepts.
+  *Distinct: targets ideation breadth; measured by number and quality of documented alternatives.*
+- **PI 2.3 — Evaluate** design alternatives using public health, safety, welfare, and global/cultural/social/environmental/economic factors.
+  *Distinct: focuses on contextual trade-off analysis; measured via decision matrices or trade-study rubrics.*
+- **PI 2.4 — Produce** a final design solution that satisfies the defined requirements.
+  *Distinct: addresses synthesis and final deliverable; measured by prototype, drawings, or design report rubric.*
+
+---
+
+## SO3: Communication
+*Restated:* Graduates can communicate effectively with a range of audiences.
+
+- **PI 3.1 — Compose** technical written documents with appropriate structure, clarity, and accuracy.
+  *Distinct: focuses on written modality; measured via report rubrics.*
+- **PI 3.2 — Deliver** oral presentations using clear organization and effective visuals.
+  *Distinct: focuses on oral modality; measured via presentation rubrics.*
+- **PI 3.3 — Adapt** content and style to technical and non-technical audiences.
+  *Distinct: focuses on audience tailoring; measured via comparative artifacts (e.g., executive summary vs. technical section).*
+
+---
+
+## SO4: Ethical and Professional Responsibility
+*Restated:* Graduates can recognize ethical and professional responsibilities and make informed judgments considering global, economic, environmental, and societal contexts.
+
+- **PI 4.1 — Identify** ethical and professional issues in engineering scenarios.
+  *Distinct: focuses on recognition; measured via case-study analysis rubrics.*
+- **PI 4.2 — Analyze** the global, economic, environmental, and societal impacts of engineering decisions.
+  *Distinct: focuses on impact assessment; measured by impact analysis assignments.*
+- **PI 4.3 — Justify** decisions using recognized codes of ethics or professional standards.
+  *Distinct: focuses on reasoned judgment; measured by argument quality referencing codes (e.g., NSPE, IEEE).*
+
+---
+
+## SO5: Teamwork
+*Restated:* Graduates can function effectively on teams that provide leadership, foster inclusion, and meet objectives.
+
+- **PI 5.1 — Establish** team goals, roles, and task plans.
+  *Distinct: focuses on planning phase; measured via team charters and Gantt charts.*
+- **PI 5.2 — Contribute** individual deliverables that advance team objectives.
+  *Distinct: focuses on individual accountability; measured via peer evaluations and contribution logs.*
+- **PI 5.3 — Foster** an inclusive and collaborative team environment.
+  *Distinct: focuses on team climate; measured via peer/self-assessment surveys.*
+- **PI 5.4 — Demonstrate** leadership behaviors in achieving team milestones.
+  *Distinct: focuses on leadership; measured via peer ratings and milestone completion records.*
+
+---
+
+## SO6: Experimentation and Data Analysis
+*Restated:* Graduates can develop and conduct experiments, analyze and interpret data, and apply engineering judgment.
+
+- **PI 6.1 — Design** an experiment with appropriate procedures, equipment, and controls.
+  *Distinct: focuses on experimental planning; measured via lab proposals or test plans.*
+- **PI 6.2 — Conduct** experiments and collect valid data.
+  *Distinct: focuses on execution; measured by lab notebooks and data quality checks.*
+- **PI 6.3 — Analyze** data using appropriate statistical or computational methods.
+  *Distinct: focuses on quantitative analysis; measured via lab report analysis sections.*
+- **PI 6.4 — Interpret** results and draw conclusions using engineering judgment.
+  *Distinct: focuses on inference and judgment; measured via discussion/conclusion rubric.*
+
+---
+
+## SO7: Lifelong Learning
+*Restated:* Graduates can acquire and apply new knowledge using appropriate learning strategies.
+
+- **PI 7.1 — Identify** knowledge gaps and learning needs for a given task.
+  *Distinct: focuses on self-assessment; measured via learning plans or reflections.*
+- **PI 7.2 — Locate** credible sources to acquire new knowledge.
+  *Distinct: focuses on information sourcing; measured by quality of cited references.*
+- **PI 7.3 — Apply** newly acquired knowledge to solve an engineering task.
+  *Distinct: focuses on transfer of learning; measured via project artifacts demonstrating use of new content.*
+
